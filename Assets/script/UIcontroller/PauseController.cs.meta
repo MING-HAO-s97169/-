@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: c042ca289c055e145809ccc86f503938
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - MainUI: {instanceID: 0}
+  - StoryUI: {instanceID: 0}
+  - HowPlayUI: {instanceID: 0}
+  - StoreUI: {instanceID: 0}
+  - BagUI: {fileID: 5587878898571251897, guid: 303f5462be933694cbb1936c276a6ab0, type: 3}
+  - PauseUI: {fileID: 2087763758548914818, guid: 9dc594afbd07aca45b99db4e240efc5a, type: 3}
+  - PlayingUI: {fileID: 507128420615292313, guid: cbaaf22ed65d17944a69a7c5e0139c88, type: 3}
+  - Pause: {fileID: 2087763758548914818, guid: 9dc594afbd07aca45b99db4e240efc5a, type: 3}
+  - Areyousure: {instanceID: 0}
+  - Playingcontroller: {fileID: 3025693641284040165, guid: adff22fb932ae7646be1d9c26be389da, type: 3}
+  - buttonsounds: {fileID: 8300000, guid: 0ad72276d85721a4cb8853913c59566b, type: 3}
+  - menuanimator: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 7e26cf265d8d516488a84743d891c1f6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - LevelUpUI: {fileID: 4390640533531297942, guid: 8738ec6c22bd35f4f873299536e847c1, type: 3}
+  - Playingcontroller: {fileID: 3025693641284040165, guid: adff22fb932ae7646be1d9c26be389da, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

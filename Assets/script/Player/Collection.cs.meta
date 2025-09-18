@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: 9591d6621632eea4e872654894cc8f3e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - weapon1: {instanceID: 0}
+  - weapon2: {instanceID: 0}
+  - equipmentleft: {instanceID: 0}
+  - equipmentright: {instanceID: 0}
+  - bigsword: {fileID: 2800000, guid: ae2c568f800b3c040bc475b0ff75b455, type: 3}
+  - leafknife: {fileID: 2800000, guid: 07af2ee4f3405954a837798ceb529450, type: 3}
+  - beangun: {fileID: 2800000, guid: 6c711b0be76ce2d4891d0b36f4929cf1, type: 3}
+  - sunnyflowergun: {fileID: 2800000, guid: 34fa37bbe8d6f574abf86d2f55d20eae, type: 3}
+  - bonk: {fileID: 2800000, guid: edb0c61b86fd4dd4dbaaaf511ec3d18f, type: 3}
+  - banana: {fileID: 2800000, guid: 61772f3e37407694dbb8b160c60876cf, type: 3}
+  - flyleafsword: {fileID: 2800000, guid: 3a1fa99ab676c8248a3f630c2f4cab00, type: 3}
+  - woodkai: {fileID: 2800000, guid: c2e2f7566acb1aa4b9406dbd3800d55d, type: 3}
+  - lotus: {fileID: 2800000, guid: 60f0c44ce6bab0748814633ccef89da5, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

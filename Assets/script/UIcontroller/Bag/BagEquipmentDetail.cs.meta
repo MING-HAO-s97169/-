@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2ced7f9d28f2c4842a992d2725c423f4
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - YouThingUIImageG: {instanceID: 0}
+  - BagThingImage: {instanceID: 0}
+  - Noequipment: {fileID: 21300000, guid: 52e1ce5ac6e7cda4cb522a7d28522059, type: 3}
+  - Equipment: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

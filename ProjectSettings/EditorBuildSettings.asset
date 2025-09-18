@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/UIScene/Opening.unity
+    guid: b33c94875fecf3c429cc2995ff41a7fd
+  - enabled: 1
+    path: Assets/Scenes/UIScene/MainMenu.unity
+    guid: 3656246ad3a33334ebc0c244b7e91011
+  - enabled: 1
+    path: Assets/Scenes/UIScene/Lording.unity
+    guid: a788dbe4a82666c408f24f8ab87d68cf
+  - enabled: 1
+    path: Assets/Scenes/UIScene/foreword.unity
+    guid: 8c996ad42031ff544aa83096ef30e9dc
+  - enabled: 1
+    path: "Assets/Scenes/Level/\u7B2C\u4E00.unity"
+    guid: 62342c93c44f75b49a93ee3c1d62adc6
+  - enabled: 1
+    path: "Assets/Scenes/Level/\u7B2C\u4E8C.unity"
+    guid: f753c21b61d965a40a2c1b0818f55a15
+  - enabled: 1
+    path: "Assets/Scenes/Level/\u7B2C\u4E09.unity"
+    guid: 7e55471027eb11046bcc4cc73e129bb6
+  - enabled: 1
+    path: "Assets/Scenes/Level/\u7B2C\u56DB.unity"
+    guid: 6fcb0ca588a57df49b39d135d54ee5fb
+  - enabled: 1
+    path: Assets/Scenes/UIScene/BossStart.unity
+    guid: c0a3896e22daa78408d6b4676da9ccc3
+  - enabled: 1
+    path: "Assets/Scenes/Level/\u738B.unity"
+    guid: 01bf60d9a9d588744b16ec99cf09e560
+  - enabled: 1
+    path: Assets/Scenes/UIScene/BossDie.unity
+    guid: 164f8565126c4b840b5f722560bdd9f5
+  - enabled: 1
+    path: Assets/Scenes/UIScene/End.unity
+    guid: 8281b7d2bce957b4990d5cecd2a488f5
+  m_configObjects: {}

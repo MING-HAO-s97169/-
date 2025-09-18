@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 5ab832175ed2b7045b2b773d28b083c5
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - aipath: {instanceID: 0}
+  - beesound: {fileID: 8300000, guid: c5ef797039bf82e46bb2fe19ab1dc1e2, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
